@@ -8,6 +8,10 @@
 [![Academic Evaluation: 60/60](https://img.shields.io/badge/Academic%20Score-60%2F60%20(100%25)-brightgreen.svg)]()
 [![Open in nbviewer](https://img.shields.io/badge/Open%20in-nbviewer-orange?logo=jupyter)](https://nbviewer.org/github/Souhrid-Dey/showtime-ott-viewership-prediction/blob/main/notebooks/showtime_viewership_analysis.ipynb)
 
+<p align="center">
+  <img src="reports/figures/social_preview.jpg" alt="ShowTime OTT Platform Banner" width="100%" />
+</p>
+
 > **Econometric Modeling, Statistical Diagnostics, and Predictive Analytics for OTT Content Optimization**  
 > *Developed as part of the Post Graduate Program (PGP) in Data Science.*
 
